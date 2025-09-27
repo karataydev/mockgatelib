@@ -1,3 +1,3 @@
-module github.com/karataydev/mockgate
+module github.com/karataydev/mockgatelib
 
 go 1.24.0
