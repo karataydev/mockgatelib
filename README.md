@@ -2,7 +2,7 @@
 
 A powerful, mock-first HTTP server library for Go that provides deterministic mocking with intelligent fallback proxying. Perfect for development, testing, and integration environments where you need predictable HTTP responses with the flexibility to proxy unmocked requests to real services.
 
-## Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Installation](#installation)
